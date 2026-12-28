@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "456385836893",
+    "project_id": "cartrack-85f84",
+    "storage_bucket": "cartrack-85f84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456385836893:android:2c9c14a4202f0bb0ffdab4",
+        "android_client_info": {
+          "package_name": "com.cartrack.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfmq7j0qvIyt4uq3zn0TT-KHD9LGcIEh8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
