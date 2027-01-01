@@ -22,7 +22,6 @@
     <script src="https://gstatic.com"></script>
 
     <script>
-        // Apni google-services.json se yeh 2 cheezein yahan paste karein
         var firebaseConfig = {
             apiKey: "YOUR_API_KEY",
             projectId: "YOUR_PROJECT_ID"
@@ -37,7 +36,6 @@
 
         var marker = L.marker([32.88, 73.75]).addTo(map);
 
-        // App ke 'gli_locations' folder se aakhri live location uthana
         db.collection("gli_locations").orderBy("timestamp", "desc").limit(1)
           .onSnapshot(function(snapshot) {
               snapshot.forEach(function(doc) {
